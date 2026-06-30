@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Justine 👋
 
-<!--
-**agou-dev-ph/agou-dev-ph** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+>You can call me **AGou**
 
-Here are some ideas to get you started:
+I'm a BSIT student from the Philippines with an interest in software development and technology. I'm currently building my programming skills and using GitHub to document my learning journey.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning
+
+-HTML
+-CSS
+-JavaScript
+-Python
+
+## 🎯 Goals
+
+- Build useful projects
+- Improve my problem-solving skills
+- Learn full-stack web development
+- Contribute to open-source projects
+- Complete several personal projects
+- Learn data structures and algorithms
+- Become confident using Git and GitHub
+
+## 📂 Featured Projects
+
+Coming soon...
+
+## 📫 Connect with Me
+
+- Email:
+**justine.jvivit@gmail.com**
